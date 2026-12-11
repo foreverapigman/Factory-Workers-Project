@@ -30,6 +30,8 @@ ProductionWorker::ProductionWorker(string n, string id, string date, int s, doub
     shift(s),
     hourlyRate(rate)
 {
+    if (!isValidShift(s) || !isValidRate(rate))
+        throw invalid_argument("Invalid production worker information");
 }
 
 int ProductionWorker::getShift() const

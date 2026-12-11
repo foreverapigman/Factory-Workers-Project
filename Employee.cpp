@@ -19,6 +19,12 @@ Employee::Employee(string n, string id, string date)
     employeeNumber(id),
     hireDate(date)
 {
+    if (!isValidString(n) ||
+        !isValidString(id) ||
+        !isValidString(date))
+    {
+        throw invalid_argument("Invalid employee information");
+    }
 }
 
 string Employee::getName() const

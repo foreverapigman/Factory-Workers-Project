@@ -20,6 +20,8 @@ ShiftSupervisor::ShiftSupervisor(string n, string id, string date, double salary
     annualSalary(salary),
     annualBonus(bonus)
 {
+    if (!isValidAmount(salary) || !isValidAmount(bonus))
+        throw invalid_argument("Invalid supervisor information");
 }
 
 double ShiftSupervisor::getAnnualSalary() const

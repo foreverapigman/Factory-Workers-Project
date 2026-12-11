@@ -22,6 +22,12 @@ TeamLeader::TeamLeader(string n, string id, string date, int s, double rate,
     requiredHours(required),
     attendedHours(attended)
 {
+    if (!isValidAmount(bonus) ||
+        !isValidAmount(required) ||
+        !isValidAmount(attended))
+    {
+        throw invalid_argument("Invalid team leader information");
+    }
 }
 
 double TeamLeader::getMonthlyBonus() const

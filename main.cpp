@@ -2,20 +2,23 @@
 #include "Employee.h"
 #include "ProductionWorker.h"
 #include "ShiftSupervisor.h"
+#include "TeamLeader.h"
 
 using namespace std;
 
 int main()
 {
-    ShiftSupervisor supervisor("Jeeve Stobs", "9000", "04-15-2138", 61000, 3500);
+    TeamLeader leader("Slim Shady", "255", "1500 BC",
+        1, 28.00, 450, 20, 14);
 
-    supervisor.print();
+    leader.print();
 
-    supervisor.setAnnualSalary(65000);
-    supervisor.setAnnualBonus(4000);
+    leader.setMonthlyBonus(500);
+    leader.setRequiredHours(21);
+    leader.setAttendedHours(18);
 
     cout << "\nUpdated information:\n";
-    supervisor.print();
+    leader.print();
 
     return 0;
 }

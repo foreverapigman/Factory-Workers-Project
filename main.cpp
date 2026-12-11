@@ -2,18 +2,19 @@
 #include "Employee.h"
 
 using namespace std;
+#include "ProductionWorker.h"
 
 int main()
 {
-    Employee employee("Maya Chen", "E101", "2024-04-15");
+    ProductionWorker worker("Mike Schmidt", "2", "12-10-2026", 2, 15.0);
 
-    employee.print();
+    worker.print();
 
-    cout << endl;
+    worker.setShift(1);
+    worker.setHourlyRate(20.0);
 
-    employee.setName("Maya Smith");
-
-    cout << "Updated name: " << employee.getName() << endl;
+    cout << "\nUpdated information:\n";
+    worker.print();
 
     return 0;
 }

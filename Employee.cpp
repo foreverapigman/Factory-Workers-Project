@@ -11,7 +11,6 @@ bool Employee::isValidString(const string& value)
         cout << ("String cannot be blank\n");
         return false;
     }
-
     return true;
 }
 

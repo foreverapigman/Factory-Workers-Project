@@ -1,20 +1,21 @@
 #include <iostream>
 #include "Employee.h"
+#include "ProductionWorker.h"
+#include "ShiftSupervisor.h"
 
 using namespace std;
-#include "ProductionWorker.h"
 
 int main()
 {
-    ProductionWorker worker("Mike Schmidt", "2", "12-10-2026", 2, 15.0);
+    ShiftSupervisor supervisor("Jeeve Stobs", "9000", "04-15-2138", 61000, 3500);
 
-    worker.print();
+    supervisor.print();
 
-    worker.setShift(1);
-    worker.setHourlyRate(20.0);
+    supervisor.setAnnualSalary(65000);
+    supervisor.setAnnualBonus(4000);
 
     cout << "\nUpdated information:\n";
-    worker.print();
+    supervisor.print();
 
     return 0;
 }
